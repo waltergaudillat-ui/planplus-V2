@@ -46,7 +46,7 @@ if(idModification){
 }
 
 sauvegarderDepenses(depenses);
-
+afficherBudgetAccueil();
     ouvrirPopup(
     "Information",
     "Dépense enregistrée."
