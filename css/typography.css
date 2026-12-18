@@ -1,0 +1,19 @@
+h1{
+
+    font-size:44px;
+
+    font-weight:700;
+
+    margin:0;
+
+}
+
+.slogan{
+
+    color:var(--gris);
+
+    line-height:1.6;
+
+    margin-bottom:48px;
+
+}

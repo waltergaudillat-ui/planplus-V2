@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+
+    <title>Plan+</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/typography.css">
+    <link rel="stylesheet" href="css/popup.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <img src="img/logo.png" alt="Plan+" class="logo">
+
+    <h1>Plan+</h1>
+
+    <p class="slogan">
+
+        Ton budget.<br>
+
+        Ton contrôle.<br>
+
+        Chaque jour.
+
+    </p>
+
+    <div class="card principale">
+
+        <div class="titre">
+            💶 Budget du jour
+        </div>
+
+        <div class="montant vert" id="budgetJour">
+
+    -- €
+
+</div>
+
+    </div>
+
+    <div class="double-cartes">
+
+        <div class="card">
+
+            <div class="titre">
+                📊 Dépenses du cycle
+            </div>
+
+            <div class="montant" id="depensesCycle">
+
+    0,00 €
+
+</div>
+
+        </div>
+
+        <div class="card">
+
+            <div class="titre">
+                💰 Budget restant
+            </div>
+
+            <div class="montant" id="budgetRestant">
+
+    0,00 €
+
+</div>
+
+        </div>
+
+    </div>
+
+    <a href="#" class="btn" onclick="nouvelleDepense()">
+
+    ➕ Nouvelle dépense
+
+</a>
+
+    <a href="pages/historique.html" class="btn secondaire">
+
+    📜 Historique
+
+</a>
+
+    <a href="pages/parametres.html" class="btn secondaire">
+
+    ⚙️ Paramètres
+
+</a>
+<div class="version">
+    Plan+ 2.0 Alpha
+</div>
+</div>
+<div id="popupOverlay" class="popup-overlay cache">
+
+    <div class="popup">
+
+        <h2 id="popupTitre">Information</h2>
+
+        <p id="popupMessage"></p>
+
+        <div class="popup-boutons">
+
+            <button id="popupAnnuler" class="btn btn-secondaire">
+                Annuler
+            </button>
+
+            <button id="popupValider" class="btn">
+                OK
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/sauvegarde.js"></script>
+<script src="js/cycle.js"></script>
+<script src="js/budget.js"></script>
+<script src="js/depenses.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+}
+</script>
+
+</body>
+
+</html>

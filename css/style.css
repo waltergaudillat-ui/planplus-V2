@@ -1,0 +1,350 @@
+/* =====================================================
+   PLAN+ 2.0
+   Walter Gaudillat
+   ===================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+
+    --fond:#0D1117;
+
+    --fond2:#161B22;
+
+    --carte:#1C2128;
+
+    --vert:#4FD16A;
+
+    --texte:#FFFFFF;
+
+    --gris:#A8B3C2;
+
+}
+
+body{
+
+    font-family:'Inter',sans-serif;
+
+    background:
+        radial-gradient(circle at top,
+        #20332A 0%,
+        #111827 45%,
+        #0D1117 100%);
+
+    color:var(--texte);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-start;
+    
+
+    padding:25px;
+
+}
+
+
+
+.logo{
+
+    width:120px;
+display:block;
+margin:0 auto 20px;
+
+    animation:float 3s ease-in-out infinite;
+
+    margin-bottom:20px;
+
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-8px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+
+
+/* =========================
+        CARTES
+========================= */
+
+.card{
+
+    background:linear-gradient(
+        180deg,
+        rgba(38,45,56,.98),
+        rgba(28,33,40,.98));
+
+    border-radius:24px;
+
+    padding:22px;
+
+    margin-bottom:18px;
+
+    border:1px solid rgba(255,255,255,.05);
+
+    box-shadow:
+        0 0 0 1px rgba(79,209,106,.05),
+        0 12px 30px rgba(0,0,0,.40),
+        0 0 35px rgba(79,209,106,.06);
+
+    transition:all .25s ease;
+
+}
+
+.card:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+        0 0 0 1px rgba(79,209,106,.12),
+        0 18px 40px rgba(0,0,0,.45),
+        0 0 45px rgba(79,209,106,.12);
+
+}
+
+.principale{
+
+    padding:32px;
+
+}
+
+.double-cartes{
+
+    display:flex;
+
+    gap:18px;
+
+}
+
+.double-cartes .card{
+
+    flex:1;
+
+}
+
+.titre{
+
+    color:var(--gris);
+
+    font-size:15px;
+
+    margin-bottom:12px;
+
+}
+
+.montant{
+
+    font-size:30px;
+
+    font-weight:700;
+
+}
+
+.principale .montant{
+
+    font-size:54px;
+
+}
+
+.vert{
+
+    color:var(--vert);
+
+}
+
+/* =========================
+        BOUTONS
+========================= */
+
+.btn{
+
+    width:100%;
+    display:block;
+text-decoration:none;
+text-align:center;
+
+    border:none;
+
+    border-radius:18px;
+
+    padding:18px;
+
+    font-size:20px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.20s;
+
+    margin-top:18px;
+
+}
+
+.btn{
+
+    background:linear-gradient(
+    135deg,
+    #63E06B,
+    #3DBE55);
+
+    color:white;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+
+    0 15px 30px rgba(99,224,107,.30);
+
+}
+
+.btn:active{
+
+    transform:scale(.98);
+
+}
+
+/* =========================
+      BOUTONS SECONDAIRES
+========================= */
+
+.secondaire{
+
+    margin-top:12px;
+
+    background:#242B35;
+
+    color:white;
+
+}
+
+.secondaire:hover{
+
+    background:#303845;
+
+}
+
+/* =========================
+        VERSION
+========================= */
+
+.version{
+
+    margin-top:25px;
+
+    color:#6D7785;
+
+    font-size:13px;
+
+}
+/* ==========================
+          POPUP
+========================== */
+
+.popup-cache{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.55);
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:1000;
+
+    backdrop-filter:blur(4px);
+
+}
+
+.popup{
+
+    width:min(420px,90%);
+
+    background:linear-gradient(
+        180deg,
+        rgba(42,49,61,.98),
+        rgba(30,36,45,.98));
+
+    border-radius:22px;
+
+    padding:28px;
+
+    border:1px solid rgba(255,255,255,.05);
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,.45);
+
+    text-align:center;
+
+}
+
+.popup h2{
+
+    margin-top:0;
+
+}
+
+.popup p{
+
+    color:var(--gris);
+
+    margin:20px 0 28px;
+
+    line-height:1.5;
+
+}
+
+.popup-boutons{
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+.popup-boutons .btn{
+
+    flex:1;
+
+}
+
+.btn-secondaire{
+
+    background:transparent;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    color:var(--texte);
+
+}
+

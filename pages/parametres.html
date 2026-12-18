@@ -1,0 +1,225 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Paramètres - Plan+</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/navigation.css">
+    <link rel="stylesheet" href="../css/parametres.css">
+    <link rel="stylesheet" href="../css/typography.css">
+    <link rel="stylesheet" href="../css/popup.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <a href="../index.html" class="retour">
+
+        <span class="fleche">❮</span>
+
+        <span>Retour à l'accueil</span>
+
+    </a>
+
+    <img src="../img/logo.png"
+         class="logo"
+         alt="Plan+">
+
+    <h1>Paramètres</h1>
+
+    <p class="slogan">
+
+        Personnalise ton expérience.
+
+    </p>
+
+
+    <h2 class="section-titre">Réglages</h2>
+
+
+    <div class="carte-parametre">
+
+        <div style="width:100%;">
+
+
+            <!-- MODIFIER LE CYCLE -->
+
+            <a href="cycle.html" class="carte-parametre">
+
+                <div>
+
+                    <h2>✏️ Modifier le cycle</h2>
+
+                    <p>
+                        Modifier les informations de votre cycle budgétaire actuel.
+                    </p>
+
+                </div>
+
+                <span class="chevron">›</span>
+
+            </a>
+
+
+            <!-- NOUVEAU CYCLE -->
+
+            <a href="#" class="carte-parametre"
+               onclick="nouveauCycle(); return false;">
+
+                <div>
+
+                    <h2>🔄 Nouveau cycle</h2>
+
+                    <p>
+                        Effacer les données et repartir sur un nouveau budget.
+                    </p>
+
+                </div>
+
+                <span class="chevron">›</span>
+
+            </a>
+
+
+            <!-- SAUVEGARDER -->
+
+            <a href="#" class="carte-parametre"
+               onclick="exporterDonnees(); return false;">
+
+                <div>
+
+                    <h2>💾 Sauvegarder</h2>
+
+                    <p>
+                        Télécharger une sauvegarde de vos données.
+                    </p>
+
+                </div>
+
+                <span class="chevron">›</span>
+
+            </a>
+
+
+            <!-- RESTAURER -->
+
+            <a href="#" class="carte-parametre"
+               onclick="document.getElementById('fichierSauvegarde').click(); return false;">
+
+                <div>
+
+                    <h2>📂 Restaurer</h2>
+
+                    <p>
+                        Restaurer une sauvegarde.
+                    </p>
+
+                </div>
+
+                <span class="chevron">›</span>
+
+            </a>
+
+
+            <!-- TABLEAU DE BORD -->
+
+            <div class="carte-parametre">
+
+                <div>
+
+                    <h2>📊 Tableau de bord</h2>
+
+                    <p>
+                        Personnaliser l'affichage
+                    </p>
+
+                </div>
+
+                <span class="chevron">›</span>
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+    <!-- INFORMATIONS -->
+
+    <h2 class="section-titre">INFORMATIONS</h2>
+
+
+    <div class="carte-parametre carte-info">
+
+        <div>
+
+            <h2>ℹ️ À propos de Plan+</h2>
+
+            <p>Version Alpha</p>
+
+        </div>
+
+    </div>
+
+
+</div>
+
+
+<input
+    type="file"
+    id="fichierSauvegarde"
+    accept=".json"
+    style="display:none"
+    onchange="importerDonnees(event)">
+
+
+<!-- POPUP -->
+
+<div id="popupOverlay" class="popup-overlay cache">
+
+    <div class="popup">
+
+        <h2 id="popupTitre"></h2>
+
+        <p id="popupMessage"></p>
+
+        <div class="popup-boutons">
+
+            <button id="popupAnnuler" class="btn-secondaire">
+                Annuler
+            </button>
+
+            <button id="popupValider" class="btn">
+                OK
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="../js/storage.js"></script>
+<script src="../js/ui.js"></script>
+<script src="../js/cycle.js"></script>
+<script src="../js/sauvegarde.js"></script>
+<script src="../js/app.js"></script>
+
+</body>
+
+</html>
+```
+
